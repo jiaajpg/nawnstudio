@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Admin – Nawn Photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="login" id="login"><img src="img/logo.png" alt="Nawn" class="logo"><h2>Masuk admin</h2>
+<form id="lf"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password"><p class="error" id="le" hidden></p><br><button class="btn">Masuk</button></form></div>
+<div class="adm" id="app" hidden><div class="bar"><h2 style="margin:0;flex:1">Pesanan</h2><button class="btn ghost" id="exp">Unduh rekap (Excel)</button><button class="btn ghost" id="out">Keluar</button></div>
+<div class="stats" id="stats"></div>
+<div class="bar"><select id="fs" aria-label="Filter status"></select><input type="date" id="ft" aria-label="Filter tanggal"><input id="fq" placeholder="Cari nama atau kode" aria-label="Cari"></div>
+<div class="wrap"><table><thead><tr><th>Kode</th><th>Pelanggan</th><th>Paket</th><th>Jadwal</th><th>Lokasi</th><th>Total / DP</th><th>Status</th></tr></thead><tbody id="tb"></tbody></table></div></div>
+<script src="config.js"></script><script src="store.js"></script><script src="admin.js"></script></body></html>

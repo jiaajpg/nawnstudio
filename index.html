@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nawn Photography – Booking Sesi Foto</title>
+<meta name="description" content="Pilih paket, tentukan jadwal, dan pesan sesi foto di Nawn Photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="nav"><a href="#atas"><img src="img/logo.png" alt="Nawn Photography" class="logo"></a>
+<nav><a href="#paket">Paket</a><a href="#booking">Pesan</a><a href="#tentang">Tentang</a><a href="#faq">FAQ</a><a href="#kontak">Kontak</a></nav></header>
+<main id="atas">
+<section class="hero"><span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+<h1>Simpan momen dalam cahaya terbaiknya.</h1>
+<p>Pilih paket, tentukan jam, dan pesan sesi foto Anda langsung dari sini.</p>
+<a class="btn light" href="#booking">Pesan sesi foto</a></section>
+
+<section id="paket" class="sec"><h2>Paket foto</h2>
+<p class="lead">Harga mengikuti durasi sesi dan jumlah orang.</p>
+<div class="tabs" id="tabs"></div><div class="grid" id="paket-list"></div></section>
+
+<section id="booking" class="sec"><h2>Buat pesanan</h2>
+<div class="layout"><form id="form" novalidate>
+<fieldset><legend>1. Paket</legend><select id="pilih" aria-label="Paket"></select></fieldset>
+<fieldset><legend>2. Jadwal</legend>
+<label for="tanggal">Tanggal (Senin–Sabtu)</label><input type="date" id="tanggal">
+<p class="hint" id="slot-hint">Pilih paket dan tanggal untuk melihat jam yang tersedia.</p><div class="slots" id="slots"></div></fieldset>
+<fieldset><legend>3. Data pemesan</legend>
+<label for="nama">Nama lengkap</label><input id="nama" autocomplete="name">
+<div class="two"><div><label for="telepon">Nomor WhatsApp</label><input id="telepon" type="tel" placeholder="0812 3456 7890"></div>
+<div><label for="email">Email</label><input id="email" type="email"></div></div>
+<div class="two"><div><label for="orang">Jumlah orang</label><input id="orang" type="number" min="1" value="1"></div>
+<div><label for="lokasi">Lokasi pemotretan</label><input id="lokasi" placeholder="Nama tempat atau alamat"></div></div>
+<label for="catatan">Catatan (opsional)</label><textarea id="catatan" rows="3"></textarea></fieldset>
+<p class="error" id="error" role="alert" hidden></p><button class="btn" id="submit">Kirim pesanan</button></form>
+<aside class="summary" aria-live="polite"><h3>Ringkasan</h3><dl>
+<dt>Paket</dt><dd id="s-paket">-</dd><dt>Durasi</dt><dd id="s-durasi">-</dd><dt>Maks. orang</dt><dd id="s-orang">-</dd><dt>Jadwal</dt><dd id="s-jadwal">-</dd></dl>
+<div class="total"><span>Total</span><strong id="s-total">Rp 0</strong></div>
+<div class="total"><span>DP</span><strong id="s-dp">Rp 0</strong></div></aside></div>
+<div class="receipt" id="receipt" hidden></div></section>
+
+<section id="cek" class="sec narrow"><h2>Cek pesanan</h2>
+<form id="lookup"><div class="two"><div><label for="l-kode">Kode pesanan</label><input id="l-kode" placeholder="NWN-A1B2C3"></div>
+<div><label for="l-telp">Nomor WhatsApp</label><input id="l-telp" type="tel"></div></div><button class="btn ghost">Cari pesanan</button></form>
+<p class="error" id="l-error" hidden></p><div class="receipt" id="l-result" hidden></div></section>
+
+<section id="tentang" class="sec narrow"><h2>Tentang kami</h2>
+<p>Nawn Photography melayani sesi foto potret, wisuda, keluarga, prewedding, pernikahan, dan produk. Kami bekerja dengan pencahayaan alami dan arahan yang santai, supaya hasilnya terasa jujur dan nyaman dilihat kembali.</p></section>
+
+<section id="faq" class="sec narrow"><h2>Pertanyaan umum</h2>
+<details><summary>Bagaimana cara memesan?</summary><p>Pilih paket dan jadwal, isi data, lalu kirim pesanan. Anda akan mendapat kode pesanan dan petunjuk pembayaran DP.</p></details>
+<details><summary>Berapa DP yang harus dibayar?</summary><p>DP 30% dari total, dibayar lewat QRIS. Setelah bayar, kirim bukti ke WhatsApp kami agar pesanan dikonfirmasi.</p></details>
+<details><summary>Kapan studio menerima sesi?</summary><p>Senin sampai Sabtu, pukul 07.00–17.00. Minggu libur. Dalam sehari kami menerima maksimal 5 pesanan.</p></details>
+<details><summary>Bagaimana jika ingin mengubah jadwal?</summary><p>Hubungi kami lewat WhatsApp dengan menyebutkan kode pesanan.</p></details>
+<details><summary>Kapan hasil foto diterima?</summary><p>Waktu pengerjaan disampaikan saat pesanan dikonfirmasi lewat WhatsApp.</p></details></section>
+
+<section id="kontak" class="sec narrow"><h2>Kontak</h2>
+<p>WhatsApp: <a href="https://wa.me/6283850362552" id="wa-link">0838 5036 2552</a><br>Jam layanan: Senin–Sabtu, 07.00–17.00</p></section>
+</main>
+<footer><img src="img/logo-light.png" alt="Nawn Photography" class="logo"><span>© Nawn Photography</span></footer>
+<script src="config.js"></script><script src="store.js"></script><script src="app.js"></script></body></html>
